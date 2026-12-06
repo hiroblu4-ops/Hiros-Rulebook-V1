@@ -3,7 +3,7 @@
 ---
 
 *NOTE: Every detail is subject to change for improvement. Especially the Character Sheet.*
-![Pasted image 20261114085858.png](/img/user/Z_Assets/Pasted%20image%2020261114085858.png)
+![Pasted image 20261206183016.png](/img/user/Z_Assets/Pasted%20image%2020261206183016.png)
 ## 3.1 Character Basics
 Characters are the people you play. Each has their own abilities, resources, and limits. These determine what they can accomplish, how they handle danger, and how they could develop over time.
 
